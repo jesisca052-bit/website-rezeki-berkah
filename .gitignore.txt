@@ -1,0 +1,4 @@
+config/database.php
+buat_hash.php
+*.pem
+.env
